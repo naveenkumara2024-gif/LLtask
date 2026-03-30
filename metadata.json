@@ -1,0 +1,9 @@
+{
+  "name": "Nexus AI: Smart Collaborative Task Management",
+  "description": "A next-generation, AI-native platform unifying task management, project orchestration, knowledge capture, and deep work focus.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
